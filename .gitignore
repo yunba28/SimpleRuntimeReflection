@@ -408,6 +408,7 @@ gmon.out
 # Ignore any saved local files
 **/App/AS_DEBUG/
 **/App/Screenshot/
+**/App/SimpleRuntimeReflection
 
 # Ignore resource files
 **/App/example
