@@ -3,7 +3,10 @@
 #include "Common/Name.hpp"
 #include "Utility/UtilityMacros.hpp"
 
+#include <Siv3D/HashSet.hpp>
 #include <Siv3D/HashTable.hpp>
+
+#include <cassert>
 
 // foward declare
 namespace s3d
@@ -17,10 +20,12 @@ namespace SR2
 	{
 	public:
 
-		friend struct ObjectUtility;
-
 		template<class T>
 		friend class ClassRegister;
+
+		friend struct ObjectUtility;
+
+		friend class Interface;
 
 		using construct_func = Object*(*)(void*);
 		using destruct_func = void(*)(Object*);
@@ -62,6 +67,16 @@ namespace SR2
 		bool IsChildOf(bool _bIgnoreBase = false)const
 		{
 			return IsChildOf(T::StaticClass(), _bIgnoreBase);
+		}
+
+		bool Implements(const Class* _InterfaceClass)const
+		{
+			return Interfaces.contains(_InterfaceClass);
+		}
+		template<class T>
+		bool Implements()const
+		{
+			return Implements(T::StaticClass());
 		}
 
 	private:
@@ -109,6 +124,7 @@ namespace SR2
 			ClassName = Name(_InClassName);
 			RootClass = _superClass->RootClass;
 			SuperClass = _superClass;
+			Interfaces = SuperClass->Interfaces;
 
 			Size = sizeof(ThisClassT);
 
@@ -132,12 +148,16 @@ namespace SR2
 			}
 		}
 
+		void ImplementInterface(Class* _InterfaceClass);
+
 	private:
 
 		Name ClassName{ NameNone };
 
 		Class* RootClass{ nullptr };
 		Class* SuperClass{ nullptr };
+
+		s3d::HashSet<Class*> Interfaces{};
 
 		construct_func ConstructFunc{ nullptr };
 		destruct_func  DestructFunc{ nullptr };

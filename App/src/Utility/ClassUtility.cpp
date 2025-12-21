@@ -45,4 +45,19 @@ namespace SR2
 		}
 		return _OutClasses.size() > 0;
 	}
+
+	bool ClassUtility::GetAllRegisteredClassWithInterface(s3d::Array<Class*>& _OutClasses, Class* _InterfaceClass)
+	{
+		auto& _classTable = Internal::GetClassTableView();
+		_OutClasses.clear();
+		_OutClasses.reserve(_classTable.size());
+		for (auto& [_name, _class] : _classTable)
+		{
+			if (_class->Implements(_InterfaceClass))
+			{
+				_OutClasses.push_back(_class);
+			}
+		}
+		return _OutClasses.size() > 0;
+	}
 }

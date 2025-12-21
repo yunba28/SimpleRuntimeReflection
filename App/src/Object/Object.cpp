@@ -1,5 +1,5 @@
 ﻿#include "Object/Object.hpp"
-#include "Refrection/Class.hpp"
+#include "Reflection/Class.hpp"
 
 namespace SR2
 {

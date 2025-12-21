@@ -1,4 +1,5 @@
 ﻿#include "Reflection/Class.hpp"
+#include "Interface/Interface.hpp"
 
 #include <Siv3D/HashTable.hpp>
 
@@ -25,6 +26,16 @@ namespace SR2
 			return true;
 		}
 		return SuperClass && SuperClass->IsChildOf(_CheckBaseClass);
+	}
+
+	void Class::ImplementInterface(Class* _InterfaceClass)
+	{
+		assert(_InterfaceClass);
+		if (!_InterfaceClass->IsChildOf(Interface::StaticClass()))
+			assert(!"A class is not an interface.");
+		if (Interfaces.contains(_InterfaceClass))
+			assert(!"This Interface has already been registered.");
+		Interfaces.emplace(_InterfaceClass);
 	}
 
 	void ClassRegisterBase::Register(Name _InName, Class* _InClass)

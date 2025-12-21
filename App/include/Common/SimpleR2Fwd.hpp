@@ -2,13 +2,15 @@
 
 namespace SR2
 {
-	class Object;
-	struct ObjectUtility;
+	class Name;
 
 	class Class;
 	template<class T>
 	class ClassRegister;
-	struct ClassUtility;
 
-	class Name;
+	class Object;
+	class Interface;
+
+	struct ClassUtility;
+	struct ObjectUtility;
 }

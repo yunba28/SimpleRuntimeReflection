@@ -16,9 +16,16 @@ namespace Sample
 	public:
 	};
 
-	class Actor : public Object
+	class IInitializable
+	{
+		DECLARE_INTERFACE(IInitializable)
+	public:
+	};
+
+	class Actor : public Object, public IInitializable
 	{
 		DECLARE_CLASS(Actor, Object)
+		IMPLEMENT_INTERFACE(IInitializable)
 	public:
 	};
 
@@ -76,6 +83,19 @@ void Main()
 			StringView _className = *_cls->GetName();
 			StringView _parentName = _cls->GetSuper() ? *_cls->GetSuper()->GetName() : U"null"_sv;
 			Console << U"class {} : {}"_fmt(_className, _parentName);
+		}
+	}
+
+	Console << U"\n";
+
+	{
+		Console << U"View \"IInitializable\" inheritance list ";
+		Array<SR2::Class*> _outClasses;
+		SR2::ClassUtility::GetAllRegisteredClassWithInterface(_outClasses, Sample::IInitializable::StaticClass());
+		for (auto& _cls : _outClasses)
+		{
+			StringView _className = *_cls->GetName();
+			Console << U"class {}"_fmt(_className);
 		}
 	}
 
