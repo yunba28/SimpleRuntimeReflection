@@ -5,7 +5,7 @@ REM 実行場所（App）
 set ROOT=%CD%
 
 REM 出力先
-set ARCHIVE_DIR=%ROOT%\SimpleRuntimeReflection
+set ARCHIVE_DIR=%ROOT%\SR2
 
 echo Archiving SimpleRuntimeReflection...
 echo From: %ROOT%

@@ -1,5 +1,5 @@
 # SimpleRuntimeReflection
-UnrealEngineライクなクラスの継承関係を構築するためのSiv3D用フレームワークです。`App/include`および`App/src`を丸々プロジェクトに含め、`App/include/SimpleR2.hpp`をインクルードするだけですべての機能を使用できます。
+UnrealEngineライクなクラスの継承関係を構築するためのSiv3D用フレームワークです。`App/archive.bat`を起動すると生成される`SR2`フォルダをプロジェクトに含めてください。`SR2/include/SimpleR2.hpp`をインクルードするだけですべての機能を使用できます。
 
 # 使用方法
 ## リフレクションへの登録
