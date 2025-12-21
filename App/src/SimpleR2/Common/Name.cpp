@@ -1,4 +1,4 @@
-﻿#include "Common/Name.hpp"
+﻿#include "SimpleR2/Common/Name.hpp"
 
 #include <Siv3D/Array.hpp>
 #include <Siv3D/HashTable.hpp>

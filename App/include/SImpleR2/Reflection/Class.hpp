@@ -1,7 +1,7 @@
 ﻿#pragma once
-#include "Common/SimpleR2Fwd.hpp"
-#include "Common/Name.hpp"
-#include "Utility/UtilityMacros.hpp"
+#include "SimpleR2/Common/SimpleR2Fwd.hpp"
+#include "SimpleR2/Common/Name.hpp"
+#include "SimpleR2/Utility/UtilityMacros.hpp"
 
 #include <Siv3D/HashSet.hpp>
 #include <Siv3D/HashTable.hpp>

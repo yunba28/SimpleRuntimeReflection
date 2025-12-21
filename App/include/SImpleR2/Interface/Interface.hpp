@@ -1,7 +1,7 @@
 ﻿#pragma once
-#include "Object/Object.hpp"
-#include "Reflection/Class.hpp"
-#include "Reflection/ClassMacros.hpp"
+#include "SimpleR2/Object/Object.hpp"
+#include "SimpleR2/Reflection/Class.hpp"
+#include "SimpleR2/Reflection/ClassMacros.hpp"
 
 namespace SR2
 {

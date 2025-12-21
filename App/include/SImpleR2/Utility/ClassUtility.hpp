@@ -1,5 +1,5 @@
 ﻿#pragma once
-#include "Common/SimpleR2Fwd.hpp"
+#include "SimpleR2/Common/SimpleR2Fwd.hpp"
 
 // foward declare
 namespace s3d

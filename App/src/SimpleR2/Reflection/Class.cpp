@@ -1,5 +1,5 @@
-﻿#include "Reflection/Class.hpp"
-#include "Interface/Interface.hpp"
+﻿#include "SimpleR2/Reflection/Class.hpp"
+#include "SimpleR2/Interface/Interface.hpp"
 
 #include <Siv3D/HashTable.hpp>
 
