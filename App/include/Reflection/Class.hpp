@@ -79,6 +79,9 @@ namespace SR2
 			return Implements(T::StaticClass());
 		}
 
+		bool IsAbstract()const { return bIsAbstract; }
+		bool IsFinal()const { return bIsFinal; }
+
 	private:
 
 		template<class ThisClassT>

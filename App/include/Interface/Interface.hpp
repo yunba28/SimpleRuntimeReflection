@@ -9,8 +9,6 @@ namespace SR2
 	{
 		DECLARE_CLASS_ROOT(Interface)
 	public:
-
 		static void ImplementTo(Class* _TargetClass, Class* _InterfaceClass);
-
 	};
 }

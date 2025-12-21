@@ -20,6 +20,7 @@ namespace Sample
 	{
 		DECLARE_INTERFACE(IInitializable)
 	public:
+		virtual void Initialize() = 0;
 	};
 
 	class Actor : public Object, public IInitializable
@@ -27,6 +28,9 @@ namespace Sample
 		DECLARE_CLASS(Actor, Object)
 		IMPLEMENT_INTERFACE(IInitializable)
 	public:
+
+		virtual void Initialize()override {}
+
 	};
 
 	class Pawn : public Actor

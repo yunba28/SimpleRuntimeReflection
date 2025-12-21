@@ -21,6 +21,10 @@ namespace SR2
 
 	private:
 
+		static bool		CanAllocate(size_t _Size);
+
+	private:
+
 		static allocator_type AllocatorOf1Byte;
 
 	};

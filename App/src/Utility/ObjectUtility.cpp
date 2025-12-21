@@ -11,7 +11,7 @@ namespace SR2
 	{
 		static_assert(sizeof(char) == 1);
 
-		if (_Size < sizeof(Object))
+		if (CanAllocate(_Size))
 			return nullptr;
 
 		return traits_type::allocate(AllocatorOf1Byte, _Size);
@@ -51,5 +51,10 @@ namespace SR2
 		assert(_Object);
 		Destruct(_Object, _Object->GetClass());
 		Deallocate(_Object);
+	}
+
+	bool ObjectUtility::CanAllocate(size_t _Size)
+	{
+		return _Size < sizeof(Object);
 	}
 }
