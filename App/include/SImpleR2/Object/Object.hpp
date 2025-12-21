@@ -1,5 +1,5 @@
 ﻿#pragma once
-#include "SimpleR2/Common/SimpleR2Fwd.hpp"
+#include "Common/SimpleR2Fwd.hpp"
 
 namespace SR2
 {

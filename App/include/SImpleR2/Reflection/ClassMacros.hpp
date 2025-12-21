@@ -1,5 +1,5 @@
 ﻿#pragma once
-#include "SimpleR2/Utility/UtilityMacros.hpp"
+#include "Utility/UtilityMacros.hpp"
 
 #define DECLARE_CLASS_ROOT(_TargetClass)\
 class _TargetClass##Register : public SR2::ClassRegister<_TargetClass>{\

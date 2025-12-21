@@ -1,6 +1,6 @@
-﻿#include "SimpleR2/Utility/ClassUtility.hpp"
+﻿#include "Utility/ClassUtility.hpp"
 
-#include "SimpleR2/Reflection/Class.hpp"
+#include "Reflection/Class.hpp"
 
 #include <Siv3D/Array.hpp>
 

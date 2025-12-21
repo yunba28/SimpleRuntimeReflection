@@ -1,4 +1,4 @@
-﻿#include "SimpleR2/Interface/Interface.hpp"
+﻿#include "Interface/Interface.hpp"
 
 namespace SR2
 {

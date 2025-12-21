@@ -1,7 +1,7 @@
-﻿#include "SimpleR2/Utility/ObjectUtility.hpp"
+﻿#include "Utility/ObjectUtility.hpp"
 
-#include "SimpleR2/Object/Object.hpp"
-#include "SimpleR2/Reflection/Class.hpp"
+#include "Object/Object.hpp"
+#include "Reflection/Class.hpp"
 
 namespace SR2
 {
